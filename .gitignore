@@ -1,0 +1,11 @@
+# Données locales générées à l'exécution
+config.json
+log.txt
+
+# Fichiers Windows
+Thumbs.db
+Desktop.ini
+
+# Divers
+*.log
+*.tmp
